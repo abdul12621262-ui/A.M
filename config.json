@@ -1,0 +1,56 @@
+{
+  "accountAgeThresholdDays": 7,
+  "scoring": {
+    "accountTooYoung": 5,
+    "suspiciousUsername": 5,
+    "avatarFlagged": 10,
+    "linkInUsername": 6,
+    "spamUsername": 4,
+    "apiFallbackPenalty": 3,
+    "actionTrigger": 10
+  },
+  "quarantine": {
+    "roleName": "Quarantined",
+    "channelName": "quarantined",
+    "autoCreate": true
+  },
+  "modLog": {
+    "channelName": "mod-logs"
+  },
+  "avatarModeration": {
+    "enabled": true,
+    "cacheExpiryHours": 24,
+    "retryAttempts": 2,
+    "retryDelayMs": 1000,
+    "thresholds": {
+      "nsfw": 0.60,
+      "sexual": 0.50,
+      "violence": 0.70
+    }
+  },
+  "keywords": {
+    "sexual": [
+      "sex", "porn", "xxx", "nude", "boobs", "ass", "dick",
+      "pussy", "cum", "hentai", "onlyfans", "nsfw", "fap",
+      "lewd", "r34", "rule34", "e621", "ahegao", "loli",
+      "nudes", "sexting", "horny", "erotic", "fetish"
+    ],
+    "scam": [
+      "free robux", "nitro generator", "steam gift", "free money",
+      "claim reward", "verify account", "click here", "limited offer",
+      "free nitro", "gift card", "crypto airdrop", "investment",
+      "earn money", "dm me for", "cashapp", "bitcoin free"
+    ],
+    "suspicious": [
+      "bit.ly", "tinyurl", "discord.gg", "discord.com/invite",
+      "join our server", "click link", "shorturl", "t.co",
+      "goo.gl", "is.gd", "v.gd", "cutt.ly"
+    ]
+  },
+  "usernamePatterns": {
+    "linkRegex": "(https?:\\/\\/|discord\\.gg\\/|discord\\.com\\/invite\\/|bit\\.ly\\/|tinyurl\\.com\\/)",
+    "spamRegex": "^[a-z]{1,3}[0-9]{4,}$|^[A-Za-z0-9]{15,}$|^[^a-zA-Z]*$",
+    "obfuscationRegex": "([a-zA-Z]\\s){3,}|(.)(\\2){4,}|[\\u200B-\\u200F\\u2028-\\u202F\\uFEFF]",
+    "inviteRegex": "(discord\\.gg|discordapp\\.com\\/invite)\\/[a-zA-Z0-9]+"
+  }
+}
